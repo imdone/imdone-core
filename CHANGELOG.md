@@ -1,3 +1,7 @@
+## 2.8.6
+
+- Move cards without rewriting distant duplicate orders. Change only the moved card when possible; otherwise rebalance the smallest feasible contiguous neighbor group while preserving requested placement and other cards’ relative order. Avoid writes for same-list no-ops and preserve numeric storage, including extreme values after reload. Write positive exponents in the existing readable form and correctly replace or remove legacy positive-exponent metadata.
+
 ## 2.8.5
 
 - Preserve unresolved Git conflict files during automatic reads and watcher refreshes, keeping both ordering choices and conflict markers intact while cards remain inspectable. Recheck the source before automatic writeback so newly introduced conflicts are preserved, and resume ordinary normalization after resolution.
