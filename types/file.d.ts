@@ -266,7 +266,7 @@ export class File extends Emitter<[never]> {
             pad: number;
             checked: boolean;
         } | null;
-        updateOrderMeta(config: any, descContent?: any): undefined;
+        updateOrderMeta(config: any, descContent?: any): void;
         replaceContent(regex: any, replacement: any): void;
         replaceMetaSep(oldMetaSep: any, newMetaSep: any): void;
         updateContext(): void;

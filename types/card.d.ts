@@ -168,7 +168,7 @@ export function newCard(task: any, _project: any, dontParse: any): {
         pad: number;
         checked: boolean;
     } | null;
-    updateOrderMeta(config: any, descContent?: any): undefined;
+    updateOrderMeta(config: any, descContent?: any): void;
     replaceContent(regex: any, replacement: any): void;
     replaceMetaSep(oldMetaSep: any, newMetaSep: any): void;
     updateContext(): void;
